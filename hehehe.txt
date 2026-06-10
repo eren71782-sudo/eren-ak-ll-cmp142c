@@ -1,0 +1,12 @@
+class person:
+    def speak(self):
+        print(f"{self.name} konuştu.")
+    
+    def eat(self):
+        print(f"{self.name} yemek yedi..")
+
+insan1 = person()
+insan1.name ="eren"
+
+insan1.speak()
+insan1.eat()
